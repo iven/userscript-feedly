@@ -329,6 +329,7 @@
       "click",
       function (e) {
         if (!this.classList.contains("LeftnavItem--selected")) return;
+        if (!e.target.closest(".LeftnavItem__label")) return;
 
         e.preventDefault();
         e.stopPropagation();
